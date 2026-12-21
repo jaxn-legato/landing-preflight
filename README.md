@@ -10,7 +10,7 @@ The output is a Markdown fix list ranked blocker, should-fix, nice-to-have, with
 2. Copy the skill folder into your Claude Code skills directory.
 
    ```
-   git clone <this-repo-url> landing-preflight-repo
+   git clone https://github.com/jaxn-legato/landing-preflight.git landing-preflight-repo
    cp -r landing-preflight-repo/landing-preflight ~/.claude/skills/
    ```
 
